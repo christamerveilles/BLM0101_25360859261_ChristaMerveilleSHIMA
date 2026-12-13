@@ -1,4 +1,5 @@
 Ad Soyad: Christa Merveille SHIMA
+
 Öğrenci Numara: 25360859261
 
 Görsel Veri Temsili ve Piksel Sanatı
